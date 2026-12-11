@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 0.29.1 (11 December, 2026)
+
+### Fixed
+
+* Enforce bounded incremental decompression (`CVE-2026-142228`), `Content-Encoding` chain depth limits (`CVE-2026-142229`), and URL/header/multipart/`DigestAuth`/WSGI security hardening. (#3927)
+
 ## 0.29.0 (26 November, 2026)
 
 * Minimum supported Python version is now 3.10
